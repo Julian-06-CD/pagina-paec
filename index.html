@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Disposición inadecuada de residuos sólidos</title>
+  <style>
+    :root{--bg:#f7f8fb;--card:#ffffff;--accent:#2b7cff;--muted:#6b7280}
+    body{font-family:Inter, system-ui, Arial, sans-serif;background:var(--bg);margin:0;padding:20px;color:#111}
+    .container{max-width:900px;margin:0 auto}
+    header{display:flex;align-items:center;gap:16px}
+    h1{margin:6px 0;font-size:24px}
+    p.lead{color:var(--muted);margin-top:0}
+    .card{background:var(--card);border-radius:10px;padding:18px;margin-top:18px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    table{width:100%;border-collapse:collapse;margin-top:12px}
+    th,td{padding:8px 10px;border:1px solid #eef2f7;text-align:left;font-size:14px}
+    th{background:#fbfdff}
+    .download{display:inline-block;margin-top:10px;padding:8px 12px;background:var(--accent);color:#fff;border-radius:8px;text-decoration:none}
+    footer{color:var(--muted);font-size:13px;margin-top:20px;text-align:center}
+    @media (max-width:600px){h1{font-size:20px} .card{padding:12px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 24 24' fill='none' stroke='%232b7cff' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M21 11.5a8.38 8.38 0 0 1-.9 3.8L12 22v-6l6-3.6A8.5 8.5 0 0 0 21 11.5z'></path><path d='M3 12.5A8.38 8.38 0 0 0 3.9 8L12 2v6L6 11.6A8.5 8.5 0 0 1 3 12.5z'></path></svg>" alt="icon">
+      <div>
+        <h1>Disposición inadecuada de residuos sólidos</h1>
+        <p class="lead">Esta es una pagina sobre el proyecto PAEC, del equipo 5 grupo 122.</p>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>¿Por qué es un problema?</h2>
+      <p>La disposición inadecuada de residuos sólidos (como botellas PET, bolsas plásticas y otros desechos) causa contaminación de suelos y aguas, afecta la fauna, y aumenta riesgos sanitarios. El PET tarda cientos de años en degradarse y, si no se separa y recicla, termina en rellenos o en el ambiente.</p>
+      <ul>
+        <li>Contaminación visual y de ecosistemas.</li>
+        <li>Obstrucción de vías y drenajes (inundaciones).</li>
+        <li>Impacto en la salud pública y en la vida silvestre.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Resultados — Encuesta sobre PET</h2>
+      <p>Tablas con los datos de las encuestas.</p>
+      
+      <h3 style="margin-top:14px">Pregunta 1: ¿Crees que el uso del PET influye negativamente al medio ambiente?</h3>
+      <table>
+        <thead><tr><th>Respuesta</th><th>Personas</th><th>Porcentaje</th></tr></thead>
+        <tbody>
+          <tr><td>Sí</td><td>22</td><td>68.8%</td></tr>
+          <tr><td>No</td><td>2</td><td>6%</td></tr>
+          <tr><td>Algunas veces</td><td>8</td><td>25%</td></tr>
+          <tr><th>Total</th><th>32</th><th>100%</th></tr>
+        </tbody>
+      </table>
+
+      <h3 style="margin-top:12px">Pregunta 2: Después de usar envases PET, ¿los reciclas?</h3>
+      <table>
+        <thead><tr><th>Respuesta</th><th>Personas</th><th>Porcentaje</th></tr></thead>
+        <tbody>
+          <tr><td>Sí</td><td>17</td><td>40.6%</td></tr>
+          <tr><td>No</td><td>2</td><td>6.3%</td></tr>
+          <tr><td>Algunas veces</td><td>13</td><td>53.1%</td></tr>
+          <tr><th>Total</th><th>32</th><th>100%</th></tr>
+        </tbody>
+      </table>
+
+      <h3 style="margin-top:12px">Pregunta 3: ¿Es necesario consumir tantas botellas de PET?</h3>
+      <table>
+        <thead><tr><th>Respuesta</th><th>Personas</th><th>Porcentaje</th></tr></thead>
+        <tbody>
+          <tr><td>Sí</td><td>30</td><td>93.8%</td></tr>
+          <tr><td>No</td><td>0</td><td>0%</td></tr>
+          <tr><td>Algunas veces</td><td>2</td><td>6.3%</td></tr>
+          <tr><th>Total</th><th>32</th><th>100%</th></tr>
+        </tbody>
+      </table>
+
+      <h3 style="margin-top:12px">Pregunta 4: ¿Cuántas botellas crees reunir en 3 meses?</h3>
+      <table>
+        <thead><tr><th>Rango</th><th>Personas</th><th>Porcentaje</th></tr></thead>
+        <tbody>
+          <tr><td>30-40</td><td>22</td><td>68.8%</td></tr>
+          <tr><td>41-55</td><td>5</td><td>15.6%</td></tr>
+          <tr><td>60-80</td><td>5</td><td>15.6%</td></tr>
+          <tr><th>Total</th><th>32</th><th>100%</th></tr>
+        </tbody>
+      </table>
+
+      <h3 style="margin-top:12px">Pregunta 5: ¿Qué porcentaje recicla cada año?</h3>
+      <table>
+        <thead><tr><th>Rango</th><th>Personas</th><th>Porcentaje</th></tr></thead>
+        <tbody>
+          <tr><td>40-50</td><td>16</td><td>50%</td></tr>
+          <tr><td>50-60</td><td>10</td><td>31.3%</td></tr>
+          <tr><td>60-70</td><td>6</td><td>18.8%</td></tr>
+          <tr><th>Total</th><th>32</th><th>100%</th></tr>
+        </tbody>
+      </table>
+
+      <h3 style="margin-top:12px">Pregunta 6: ¿Cuántos años tarda el PET en degradarse?</h3>
+      <table>
+        <thead><tr><th>Rango</th><th>Personas</th><th>Porcentaje</th></tr></thead>
+        <tbody>
+          <tr><td>90-100</td><td>7</td><td>21.9%</td></tr>
+          <tr><td>100-200</td><td>11</td><td>34.4%</td></tr>
+          <tr><td>500-1000</td><td>14</td><td>43.8%</td></tr>
+          <tr><th>Total</th><th>32</th><th>100%</th></tr>
+        </tbody>
+      </table>
+
+    </section>
+
+    <section class="card">
+      <h2>Sugerencias prácticas</h2>
+      <ol>
+        <li>Reducir: evita comprar agua embotellada si puedes usar una botella reutilizable y filtro.</li>
+        <li>Reutilizar: usa envases PET para almacenar, manualidades o proyectos antes de desecharlos.</li>
+        <li>Reciclar: separa PET en casa y llévalo a centros de acopio o puntos verdes.</li>
+      </ol>
+      <p style="margin-bottom:0"></p>
+    </section>
+
+    <footer>
+     Elaborado por: Julian Romero Brito, Ricardo Cruz Hernandez y Sergio Alejandro Morales Dominguez
+    </footer>
+  </div>
+</body>
+</html>
